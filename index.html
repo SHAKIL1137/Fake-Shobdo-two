@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Basic page information and responsive viewport setup. -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explore a warm welcome in English and Bangla."
+    />
+    <meta name="theme-color" content="#f6f7f2" />
+    <title>Shobdo — Words that bring us closer</title>
+    <!-- Load English and Bengali fonts used by the page. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Keep styles and behavior in separate files for easier editing. -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- defer waits until the HTML is parsed before running JavaScript. -->
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- Header: brand, section links, theme control, and language control. -->
+    <header class="site-header">
+      <a class="brand" href="#home">
+        <span>shobdo</span>
+      </a>
+      <div class="header-controls">
+        <button class="theme-toggle" type="button">
+          <span>☾</span>
+        </button>
+        <!-- data-language is read by script.js when a language is selected. -->
+        <div class="language-switch">
+          <button class="is-selected" type="button" data-language="en">EN</button>
+          <span></span>
+          <button type="button" data-language="bn">বাং</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- A looping sample ticker; replace these headlines with current stories when available. -->
+    <section class="news-ticker">
+      <span class="ticker-label" data-i18n="breakingNews">BREAKING NEWS</span>
+      <div class="ticker-viewport">
+        <div class="ticker-track">
+          <div class="ticker-group">
+            <a href="#moments" data-i18n="tickerHeadlineOne">A warm hello helps people feel welcome.</a>
+            <a href="#moments" data-i18n="tickerHeadlineTwo">Listening with care makes room for everyone.</a>
+          </div>
+          <!-- Repeat the headlines for a seamless visual loop. -->
+          <div class="ticker-group ticker-group--duplicate">
+            <span data-i18n="tickerHeadlineOne">A warm hello helps people feel welcome.</span>
+            <span data-i18n="tickerHeadlineTwo">Listening with care makes room for everyone.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <main class="intro" id="about">
+      <h1 data-i18n="introTitle">Moreunderstanding.</h1>
+      <p data-i18n="introText">
+        Language opens doors, not walls. Explore this space in English or Bangla,
+        and feel at home in the words you choose.
+      </p>
+    </main>
+
+  </body>
+</html>
